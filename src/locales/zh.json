@@ -1,12 +1,18 @@
 {
   "app": {
     "title": "生活模块",
-    "customerSupport": "客户支持",
-    "directMessages": "私信",
-    "send": "发送",
-    "typeMessage": "输入消息…",
-    "queue": "队列",
-    "myChats": "我的聊天",
-    "claim": "领取处理"
+    "actions": { "send": "发送", "queue": "队列" },
+    "warnings": {
+      "unsupported": "此功能尚未支持。",
+      "adminOnly": "仅限管理员。"
+    },
+    "modules": {
+      "tasks": { "title": "任务", "desc": "管理任务与待办清单。" },
+      "notes": { "title": "笔记", "desc": "创建并整理笔记。" },
+      "calendar": { "title": "日历", "desc": "安排事件与预约。" },
+      "support": { "title": "客户支持", "desc": "提供实时客户支持。" },
+      "budget": { "title": "预算", "desc": "跟踪收入与支出。" },
+      "dm": { "title": "私信", "desc": "向朋友发送私密消息。" }
+    }
   }
 }

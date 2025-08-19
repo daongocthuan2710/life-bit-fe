@@ -1,12 +1,30 @@
 {
   "app": {
-    "title": "Các Mô-đun Cuộc Sống",
-    "customerSupport": "Hỗ trợ Khách hàng",
-    "directMessages": "Tin nhắn Trực tiếp",
-    "send": "Gửi",
-    "typeMessage": "Nhập tin nhắn…",
-    "queue": "Hàng chờ",
-    "myChats": "Cuộc trò chuyện của tôi",
-    "claim": "Nhận xử lý"
+    "title": "Các mô-đun cuộc sống",
+    "actions": { "send": "Gửi", "queue": "Hàng chờ" },
+    "warnings": {
+      "unsupported": "Tính năng này chưa hỗ trợ.",
+      "adminOnly": "Chỉ có admin mới truy cập được."
+    },
+    "modules": {
+      "tasks": { "title": "Công việc", "desc": "Quản lý nhiệm vụ và danh sách việc cần làm." },
+      "notes": { "title": "Ghi chú", "desc": "Tạo và sắp xếp ghi chú." },
+      "calendar": { "title": "Lịch", "desc": "Lên lịch sự kiện và cuộc hẹn." },
+      "support": { "title": "Hỗ trợ khách hàng", "desc": "Cung cấp hỗ trợ theo thời gian thực." },
+      "budget": { "title": "Ngân sách", "desc": "Theo dõi thu nhập và chi tiêu." },
+      "dm": { "title": "Tin nhắn riêng", "desc": "Gửi tin nhắn riêng cho bạn bè." }
+    },
+    "support": {
+      "tabs": { "queue": "Hàng chờ", "myChats": "Cuộc chat của tôi" },
+      "sections": { "unassigned": "Chưa gán", "conversations": "Cuộc trò chuyện" },
+      "claim": "Nhận",
+      "claimedToast": "Đã nhận {{name}}",
+      "actions": { "openInNew": "Mở hộp thư" },
+      "about": { "lastActive": "Khoảng {{when}} trước" },
+      "labels": { "claimedByYou": "Đã nhận", "secure": "Bảo mật" },
+      "tips": { "secure": "Tin nhắn được mã hóa khi truyền" },
+      "placeholders": { "type": "Nhập tin nhắn..." },
+      "empty": { "queue": "Không có mục nào trong hàng chờ", "noConversation": "Hãy chọn một cuộc trò chuyện" }
+    }
   }
 }

@@ -1,12 +1,30 @@
 {
   "app": {
     "title": "Life Modules",
-    "customerSupport": "Customer Support",
-    "directMessages": "Direct Messages",
-    "send": "Send",
-    "typeMessage": "Type a message…",
-    "queue": "Queue",
-    "myChats": "My chats",
-    "claim": "Claim"
+    "actions": { "send": "Send", "queue": "Queue" },
+    "warnings": {
+      "unsupported": "This feature is not supported yet.",
+      "adminOnly": "Admins only."
+    },
+    "modules": {
+      "tasks": { "title": "Tasks", "desc": "Manage tasks and to-do lists." },
+      "notes": { "title": "Notes", "desc": "Create and organize notes." },
+      "calendar": { "title": "Calendar", "desc": "Schedule events and appointments." },
+      "support": { "title": "Customer Support", "desc": "Provide real-time customer support." },
+      "budget": { "title": "Budget", "desc": "Track income and expenses." },
+      "dm": { "title": "Direct Messages", "desc": "Send private messages to friends." }
+    },
+    "support": {
+      "tabs": { "queue": "Queue", "myChats": "My chats" },
+      "sections": { "unassigned": "Unassigned", "conversations": "Conversations" },
+      "claim": "Claim",
+      "claimedToast": "Claimed {{name}}",
+      "actions": { "openInNew": "Open inbox" },
+      "about": { "lastActive": "About {{when}} ago" },
+      "labels": { "claimedByYou": "Claimed", "secure": "Secure" },
+      "tips": { "secure": "Messages are encrypted in transit" },
+      "placeholders": { "type": "Type a message..." },
+      "empty": { "queue": "No items in queue", "noConversation": "Select a conversation" }
+    }
   }
 }

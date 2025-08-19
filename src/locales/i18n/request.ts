@@ -1,14 +1,12 @@
 import {getRequestConfig} from 'next-intl/server';
-import type {AbstractIntlMessages} from 'next-intl';
-
-const LOCALES = ['en', 'vi', 'zh'] as const;
-type Locale = typeof LOCALES[number];
+import {LOCALE_OPTIONS, LOCALES} from "@/constants";
+import {TLocale} from "@/types";
 
 export default getRequestConfig(async ({locale}) => {
-    const l: Locale = (LOCALES as readonly string[]).includes(locale as string)
-        ? (locale as Locale)
-        : 'en';
-    const messages = (await import(`@/locales/${locale}.json`)).default as AbstractIntlMessages;
+    const l: TLocale = (LOCALE_OPTIONS as readonly string[]).includes(locale as string)
+        ? (locale as TLocale)
+        : LOCALES.EN.value;
+    const messages = (await import(`@/locales/${locale}.json`)).default;
 
     return { locale: l, messages };
 });
