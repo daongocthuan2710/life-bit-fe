@@ -1,0 +1,12 @@
+{
+  "app": {
+    "title": "生活模块",
+    "customerSupport": "客户支持",
+    "directMessages": "私信",
+    "send": "发送",
+    "typeMessage": "输入消息…",
+    "queue": "队列",
+    "myChats": "我的聊天",
+    "claim": "领取处理"
+  }
+}

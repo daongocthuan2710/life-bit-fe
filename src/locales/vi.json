@@ -1,0 +1,12 @@
+{
+  "app": {
+    "title": "Các Mô-đun Cuộc Sống",
+    "customerSupport": "Hỗ trợ Khách hàng",
+    "directMessages": "Tin nhắn Trực tiếp",
+    "send": "Gửi",
+    "typeMessage": "Nhập tin nhắn…",
+    "queue": "Hàng chờ",
+    "myChats": "Cuộc trò chuyện của tôi",
+    "claim": "Nhận xử lý"
+  }
+}

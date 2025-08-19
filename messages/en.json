@@ -1,0 +1,12 @@
+{
+  "app": {
+    "title": "Life Modules",
+    "customerSupport": "Customer Support",
+    "directMessages": "Direct Messages",
+    "send": "Send",
+    "typeMessage": "Type a message…",
+    "queue": "Queue",
+    "myChats": "My chats",
+    "claim": "Claim"
+  }
+}
